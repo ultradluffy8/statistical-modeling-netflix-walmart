@@ -25,3 +25,17 @@ This repository contains comprehensive Exploratory Data Analysis (EDA), Statisti
 1. Clone the repository:
    ```bash
    git clone [https://github.com/your-username/statistical-modeling-netflix-walmart.git](https://github.com/your-username/statistical-modeling-netflix-walmart.git)
+Install dependencies:
+
+Bash
+pip install -r requirements.txt
+Open the Jupyter Notebook inside the notebooks/ directory.
+
+
+---
+
+### Step 4: Clean Up Your Code Before Pushing
+Before you run `git push`, make sure your Jupyter Notebooks look professional:
+* **Remove dead code:** Delete experimental blocks or cells that threw errors.
+* **Add markdown headers:** Break your notebook into logical sections (e.g., *1. Data Cleaning*, *2. Univariate & Bivariate EDA*, *3. Hypothesis Testing*, *4. Business Insights*).
+* **Comment your code:** Ensure complex Pandas operations or custom functions have brief inline explanations.
